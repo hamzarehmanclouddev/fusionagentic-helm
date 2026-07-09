@@ -1,0 +1,21 @@
+apiVersion: v1
+entries:
+  fusionagentic:
+  - apiVersion: v2
+    appVersion: 3.1.2
+    created: "2026-07-09T08:27:56.733565+05:00"
+    description: Helm chart for FusionAgentic - visual AI agent builder
+    digest: 9632e36b9e4bd043b8c06a75ffa2c9e411f73dbff6b63842fb010873fe730669
+    keywords:
+    - fusionagentic
+    - ai
+    - agents
+    - llm
+    maintainers:
+    - name: FusionAgentic
+    name: fusionagentic
+    type: application
+    urls:
+    - https://hamzarehmansheikh4.github.io/fusionagentic-helm/fusionagentic-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-07-09T08:27:56.73191+05:00"
