@@ -16,6 +16,6 @@ entries:
     name: fusionagentic
     type: application
     urls:
-    - https://hamzarehmansheikh4.github.io/fusionagentic-helm/fusionagentic-0.1.0.tgz
+    - https://hamzarehmanclouddev.github.io/fusionagentic-helm/fusionagentic-0.1.0.tgz
     version: 0.1.0
 generated: "2026-07-09T08:27:56.73191+05:00"
